@@ -1,8 +1,8 @@
-# SwapVision Privacy Policy — Android XR
+# SwapVision Privacy Policy — Android
 
-- **App:** SwapVision (on Google Play, for Android XR devices)
+- **App:** SwapVision (on Google Play, for Android phones, tablets and Android XR devices)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** November 21, 2026
+- **Last updated:** December 15, 2026
 
 ---
 
@@ -22,7 +22,7 @@ SwapVision ("the app") is a tile-swapping picture puzzle game published on Googl
 
 Contact: **davinci.dalhi@gmail.com**
 
-This policy covers SwapVision on Android XR devices (such as Samsung Galaxy XR), installed from Google Play. SwapVision for Meta Quest and for Apple devices have their own policies.
+This policy covers SwapVision on Android phones and tablets and on Android XR devices (such as Samsung Galaxy XR), installed from Google Play: the same app on all of them. SwapVision for Meta Quest and for Apple devices have their own policies.
 
 ---
 
@@ -43,9 +43,11 @@ What happens:
 
 The app talks to Google Play through the Google Play Billing library, which is Google's code inside the app. Google handles purchases, and anything that library reports to Google, under [Google's Privacy Policy](https://policies.google.com/privacy).
 
-### 2.2 Eyes, hands and controllers
+### 2.2 Touches, eyes, hands and controllers
 
-SwapVision is a window in your space. Android XR turns where you look and pinch (or point with your hand or a controller) into taps on that window, as on a touch screen: the app only receives where on its window you point, press and drag, so that you can swap and turn pieces and press buttons. This is used on the spot and is never saved or sent. The app does not read where your eyes look, your head position, your hands, your room or any camera image: Android XR keeps those to itself.
+On a phone or tablet, the app receives where you touch its screen, so that you can swap and turn pieces and press buttons. This is used on the spot and is never saved or sent.
+
+On a headset, SwapVision is a window in your space. Android XR turns where you look and pinch (or point with your hand or a controller) into taps on that window, as on a touch screen: the app only receives where on its window you point, press and drag, so that you can swap and turn pieces and press buttons. This is used on the spot and is never saved or sent. The app does not read where your eyes look, your head position, your hands, your room or any camera image: Android XR keeps those to itself.
 
 ### 2.3 Emails you send us
 
@@ -90,7 +92,7 @@ The app contains no analytics or crash-reporting code. If the app crashes and yo
 | Data | How long it is kept |
 |---|---|
 | Your purchases | On your Google account, kept by Google under Google's Privacy Policy. |
-| Where you look, point and pinch | Not kept: used on the spot by Android XR. |
+| Where you touch, look, point and pinch | Not kept: used on the spot. |
 | Data on your device (section 3) | Until you clear the app's storage or uninstall the app. |
 | Emails you send us | While we handle your request (section 2.3). |
 
@@ -152,7 +154,7 @@ SwapVision does not request access to the camera, microphone, location, contacts
 
 ## 11. Third Parties, Advertising and Sharing
 
-SwapVision contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android XR, Google Play and Google Play Billing, described in section 2.
+SwapVision contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android, Android XR, Google Play and Google Play Billing, described in section 2.
 
 ---
 
