@@ -1,20 +1,27 @@
-# SwapVision Support — Android XR
+# SwapVision Support — Android
 
-SwapVision is a tile-swapping picture puzzle game for Android XR devices, published by Meshy on Google Play.
+SwapVision is a tile-swapping picture puzzle game for Android phones, tablets and Android XR devices, published by Meshy on Google Play.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
+
+## Supported devices
+
+Android phones and tablets running Android 12L or later (64-bit), and Android XR headsets, such as the Samsung Galaxy XR.
 
 ## Playing
 
-- **The goal:** a picture is cut into square pieces and scrambled. Swap the pieces until the picture is whole. The finished picture is shown beside the board.
-SwapVision opens as a window in your space. Point at a piece with your hand (or look at it, or use a controller) and pinch.
+On a phone or tablet, SwapVision fills the screen and turns with the device, in portrait or landscape. Tap and swipe the pieces. Swipe in from the edge of the screen only to show the system bars.
 
-- **Swap:** pinch a piece, then pinch another: the two trade places. Pinch the first piece again to cancel.
-- **Turn:** in later worlds each piece has several faces, and only one is right. Pinch a piece and drag across it to turn it: up, down, left or right. Silver and Gold have coins with two faces, Platinum and Emerald pieces with four faces, Diamond to Legend cubes with six.
+On a headset, SwapVision opens as a window in your space. Point at a piece with your hand (or look at it, or use a controller) and pinch.
+
+- **The goal:** a picture is cut into square pieces and scrambled. Swap the pieces until the picture is whole. The finished picture is shown above the board (in landscape and on a headset, beside it).
+
+- **Swap:** tap a piece, then tap another (on a headset, pinch): the two trade places. Tap the first piece again to cancel.
+- **Turn:** in later worlds each piece has several faces, and only one is right. Swipe across a piece (on a headset, pinch and drag) to turn it: up, down, left or right. Silver and Gold have coins with two faces, Platinum and Emerald pieces with four faces, Diamond to Legend cubes with six.
 - A level is done when every piece is in the right place showing the right face. A piece in the right place with a wrong face flashes red after each move.
 - **No timer, no move limit:** SwapVision only counts your moves (each swap and each turn is one). Every solved level earns three stars and 10 points.
 - **Stuck?** The lightbulb shows the solution: every piece moves home and turns to its right face. The first time on a level it uses one solution credit; showing it again is free. Watching the solution does not solve the level: the level starts over after a moment, for you to solve.
 - A short guided tutorial runs the first time you open the game; **How to Play → Replay Tutorial** runs it again.
-- **Back** closes a window, then leaves the level.
+- **Back** (on a phone, the back gesture) closes a window, then leaves the level.
 
 ## Worlds
 
@@ -37,7 +44,7 @@ SwapVision opens as a window in your space. Point at a piece with your hand (or 
 
 ## Privacy
 
-See the [SwapVision privacy policy for Android XR](PRIVACY_POLICY_ANDROID_XR.md).
+See the [SwapVision privacy policy for Android](PRIVACY_POLICY_ANDROID_XR.md).
 
 ---
 
